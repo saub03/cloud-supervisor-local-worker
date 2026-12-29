@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# 개인적인 설정 및 기록
+dev_logs/
+settings/
